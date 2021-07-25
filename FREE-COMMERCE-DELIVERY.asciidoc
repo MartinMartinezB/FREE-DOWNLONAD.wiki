@@ -1,5 +1,0 @@
-Este sitio web se podrá acceder a la base de datos sobre el comercio con entrega a domicilio.
-
-La web es accesible desde cualquier navegador por Internet y tiene información referente a los indicadores que maneja el sistema y graficas básicas, contiene datos sobre los autores del sistema y el enlace del repositorio.
-
-

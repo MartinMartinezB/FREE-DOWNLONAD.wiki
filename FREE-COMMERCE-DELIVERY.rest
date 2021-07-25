@@ -1,0 +1,22 @@
+Este sitio web se podrá acceder a la base de datos sobre el comercio con entrega a domicilio.
+
+La web es accesible desde cualquier navegador por Internet y tiene información referente a los indicadores que maneja el sistema y graficas básicas, contiene datos sobre los autores del sistema y el enlace del repositorio.
+
+Imagen previa
+***
+
+Integrantes:
+* Gabriela Lasluisa
+* Martin Martinez
+* Andrés Topón
+
+***
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.freepik.es%2Ffotos-vectores-gratis%2Flogo-moto-delivery&psig=AOvVaw2qbEg0L5cbr9Ga3FSKoQwk&ust=1627248300645000&source=images&cd=vfe&ved=0CAoQjRxqFwoTCMDys7fS_PECFQAAAAAdAAAAABAD4)
+***
+La licencia que se utilizo en este proyecto fue la de MIT
+
+en esta licencia se origino en el Instituto Tecnológico de Massachusetts, es una licencia del software libre permisiva que significa que impone muy pocas limitaciones en la reutilización y por tanto posee una excelente compatibilidad de licencia.
+
+La licencia MIT es una muy parecida de BSD
+
+.
